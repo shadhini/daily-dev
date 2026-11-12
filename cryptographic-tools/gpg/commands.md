@@ -65,7 +65,7 @@ Upload public key to places
 
 
 
-Use it
+### Using it
 - sign a file: 
      
       gpg --armor --sign file.txt
@@ -99,7 +99,7 @@ Use it
       gpg --encrypt --sign --recipient recipient@example.com file.txt
 
 
-Rotate/expire
+### Rotate/expire 
  - set an expiration date on keys and renew them periodically
  - revoke/replace if compromised
 
@@ -108,9 +108,43 @@ List keys:
     gpg --list-keys 
     gpg --list-secret-keys
 
+-  to find all related subkeys and fingerprints, use:
+    
+        gpg --list-secret-keys --keyid-format LONG --with-colons
+
+
+  - In the output, you will see
+    - primary key starting with `sec`
+    - signing subkey starting with `ssb`
+    - encryption subkey starting with `sub`
+
+
+        sec   rsa4096/... (Your primary key)
+        ssb   rsa4096/... or sub   rsa4096/... (Your signing subkey, usually marked with s)
+        sub   rsa4096/ABC123456789XYZ 2022-01-01 [expires: 2026-01-01] [e] (This is your encryption subkey)
+        fpr   ABC123456789XYZ (This is the fingerprint of your key)
+
 Edit key (add subkey, set expiry, revoke subkey)
 
     gpg --edit-key KEYID
+
+- At the gpg> prompt, type expire and press Enter:
+
+      gpg> expire
+
+- To edit the expiration date of a subkey, extract the subkey number denoted as `ssb` from list of keys shown when you run `gpg --edit-key KEYID` and then select the subkey:
+
+      gpg> key SUBKEY_NUMBER
+      gpg> expire
+
+- Update expiration date, then save changes and quit with save command 
+
+      gpg> save
+
+- Export updated public key to share with others:
+
+      gpg --armor --export KEYID 
+
 
 ## When you do NOT need to revoke
 - Key never left your machine except being uploaded to your GitHub account (and you trust it wasn’t leaked)
