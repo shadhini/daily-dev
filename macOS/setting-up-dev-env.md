@@ -90,6 +90,11 @@
 - `GCM: Git Credential Manager`
     - `brew install --cask git-credential-manager`
     - Setup git - [configure git and git signing](https://github.com/shadhini/daily-dev/blob/main/git-commands/signing-commits-and-git-configurations.md)
+- `Claude Desktop App`
+  - download from the web
+  - Claude Code is built into the desktop app: 
+- `Claude CLI`
+  - [recommended method] `curl -fsSL https://claude.ai/install.sh | bash`
 - `BetterDisplay`: a tool for managing multiple displays and their resolutions on macOS, especially useful for developers who use external monitors
   - download from the web
   - adds a menu bar icon for quick access to display settings and allows you to create custom resolutions, which can be helpful for testing responsive designs or optimizing screen real estate for development work
@@ -121,7 +126,16 @@
       - [not necessary] `source ~/.zshrc`
 - `PyCharm`
     - download from the web: professional version
-    - plugins: `Github Copilot`, `Waka Time`, `Makefile Language`, `Mermaid`, ~~`Shellcheck`~~
+    - plugins: `Github Copilot`, `Waka Time`, `Makefile Language`, `Mermaid`, ~~`Shellcheck`~~, `Claude Code [Beta]` by Anthropic PBC for using claude CLI at project directory
+    - inline completions without Github Copilot
+      - Use Built-In Local Completion (Free)
+        - `Settings` > `Editor` > `General` > `Code Completion` > `Inline` >
+           check `Enable inline completion using language models` > select `Local`
+        - This uses PyCharm's bundled local model completely free, leaving your AI Assistant / Junie settings untouched
+      - Use a CLI Bridge Plugin (Uses Your Claude Pro/GPT Plus Subscription). 
+        - to get Claude or GPT inline suggestions using the subscription you already pay for 
+        - [not popular] install `Claudex Autocomplete` or `Claude/Codex Sub Autocomplete` from the Marketplace
+        - these plugins bypass the API key requirement by routing requests through the authenticated claude or codex CLI on your machine
 - `Zoom` 
   - download from the web
 - `Google Drive`: only if you sync your local files/folders with Google Drive
