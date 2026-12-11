@@ -55,7 +55,11 @@
 - `Visual Studio Code` 
     - download from the web
     - OR `brew install --cask visual-studio-code`
-    - install extensions: `Markdown All in One`, `Git Graph`,`GitLens`, `Docker`, `Dev Containers`, `Markdown Preview Enhanced`, `Markdown PDF`
+    - install extensions: 
+      - `Markdown All in One`, `Markdown Preview Enhanced`, `Markdown PDF`
+      - `Git Graph`,`GitLens`
+      - `Docker`, `Dev Containers`
+      - `Rainbow CSV`, `Edit CSV`
 - `iTerm2`
     - `brew install --cask iterm2`
 - `starship`: cross-shell prompt;  a minimal, blazing-fast, and infinitely customizable prompt for any shell
