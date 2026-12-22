@@ -130,7 +130,7 @@
       - [not necessary] `source ~/.zshrc`
 - `PyCharm`
     - download from the web: professional version
-    - plugins: `Github Copilot`, `Waka Time`, `Makefile Language`, `Mermaid`, ~~`Shellcheck`~~, `Claude Code [Beta]` by Anthropic PBC for using claude CLI at project directory
+    - plugins: `Github Copilot`, `Waka Time`, `Makefile Language`, `Mermaid`, ~~`Shellcheck`~~, `Claude Code [Beta]` by Anthropic PBC for using claude CLI at project directory, `SonarQube` (SonarLint previous version of SonarQube) for static code analysis
     - inline completions without Github Copilot
       - Use Built-In Local Completion (Free)
         - `Settings` > `Editor` > `General` > `Code Completion` > `Inline` >
